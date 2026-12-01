@@ -21,7 +21,6 @@ export default function Contact() {
             <dl>
               <div><dt>Email</dt><dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd></div>
               <div><dt>Phone</dt><dd><a href={`tel:${contact.phone.replace(/\s/g, '')}`}>{contact.phone}</a></dd></div>
-              <div><dt>Office</dt><dd>{contact.address}</dd></div>
               <div><dt>Website</dt><dd>{contact.web}</dd></div>
             </dl>
           </div>

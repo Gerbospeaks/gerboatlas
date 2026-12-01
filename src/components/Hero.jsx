@@ -6,6 +6,7 @@ import { contact } from '../data.js'
 import logo from '../assets/gerbo-atlas-logo.png'
 import logoIcon from '../assets/gerbo-atlas-icon.png'
 import cardImage from '../assets/portfolio-card.png'
+import cardImage1 from '../assets/portfolio-1.png'
 const base = import.meta.env.BASE_URL
 
 export default function Hero() {
@@ -41,7 +42,7 @@ export default function Hero() {
       </nav>
       <div className="side"><div className="sidewrap"><span>{contact.phone}</span><span>{contact.email}</span></div></div>
       <div className="copy">
-        <h1><span className="a">Software that</span><span className="b">connects buyers</span><span className="c">and sellers</span></h1>
+        <h1><span className="a">Software that</span><span className="b">connects businesses</span><span className="c">Buyers & sellers</span></h1>
         <Arrow c="arrow" />
         <div className="cta">
           <p className="sub">Subscription softwares and digital marketplaces built for small merchants and regional users.</p>

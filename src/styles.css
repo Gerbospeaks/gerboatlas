@@ -100,7 +100,7 @@ a {
   pointer-events: none;
 }
 .hero nav {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   right: 0;
@@ -143,7 +143,7 @@ a {
   top: 0;
   bottom: 0;
   width: 56px;
-  border-right: 1px solid rgba(207, 207, 207, 0.767);
+  border-right: 1px solid #cfcfcfc4;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -152,7 +152,7 @@ a {
 .side span {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-  font: 500 10px/1 var(--sans);
+  font: 500 16px/1 var(--sans);
   letter-spacing: 0.2em;
   opacity: 0.7;
   white-space: nowrap;
@@ -217,8 +217,8 @@ h1 .c {
   gap: 14px;
   align-items: center;
   margin-top: -4px;
-  background: #fff;
-  color: #0c1030;
+  background: #ca5b00;
+  color: #ffffff;
   text-decoration: none;
   font: 600 12px/1 var(--sans);
   padding: 15px 20px;
@@ -231,9 +231,9 @@ h1 .c {
   flex-wrap: wrap;
 }
 .card {
-  position: absolute;
+  position: fixed;
   right: 4vw;
-  bottom: 18%;
+  bottom: 20%;
   width: min(18vw, 280px);      /* phone is tall, so keep the width modest */
   min-width: 170px;
   aspect-ratio: 1300 / 2570;    /* match the phone PNG */
@@ -254,7 +254,7 @@ h1 .c {
   right: 7.3%;
   border-radius: 8% / 4%;
   overflow: hidden;
-  background: linear-gradient(160deg, #d9a766 0%, #a86a3a 55%, #6b3f25 100%);
+  background: linear-gradient(160deg, #fc6006 0%, #db650a 55%, #ff5e01 100%);
   z-index: 0;
 }
 
@@ -437,9 +437,10 @@ dd {
 footer {
   padding: 28px 4vw calc(28px + env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--line);
-  color: var(--muted);
+  color: var(--panel);
   font-size: 13px;
   display: flex;
+  background-color: #000000;
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
@@ -486,6 +487,7 @@ footer {
     gap: 20px;
   }
   .card {
+    position:absolute;
     right: 5vw;
     bottom: 36%;
     width: 150px;
@@ -615,7 +617,7 @@ footer {
   align-items: center;
   margin-top: 34px;
   padding: 15px 22px;
-  background: var(--fg);
+  background: #e74200;
   color: var(--bg);
   text-decoration: none;
   font: 600 13px/1 var(--sans);
@@ -700,10 +702,10 @@ footer a:hover {
   display: none;
 }
 .hero .hero-logo {
-  position: absolute;
+  position:fixed;
   top: 18px;
   left: calc(4vw + 56px);
-  z-index: 3;
+  z-index: 6;
   animation: fade 1s 0.6s both;
 }
 .bar .logo-chip img {
@@ -964,8 +966,9 @@ button.visit {
   /* Heading moved up, just under the nav */
   .hero .copy h1 {
     position: absolute;
-    top: 110px;
+    top: 100px;
     left: 0;
+    font-size: xx-large;
     right: 0;
     margin: 0;
     text-align: center;

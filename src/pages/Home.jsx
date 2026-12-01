@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import Hero from '../components/Hero.jsx'
 import { products } from '../data.js'
-
+import Aboutus from './Aboutus.jsx'
 export default function Home() {
   return (
     <>
@@ -34,6 +34,7 @@ export default function Home() {
           <Link className="link" to="/about">About Gerbo Atlas</Link>
         </div>
       </section>
+      <Aboutus />
     </>
   )
 }

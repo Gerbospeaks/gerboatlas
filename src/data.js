@@ -1,3 +1,4 @@
+
 export const products = [
   {
     name: "Subscription software",
@@ -31,17 +32,13 @@ export const products = [
 export const facts = [
   ["Registered name", "Gerbo Atlas (Private) Limited"],
   ["Registration number", "144561A07102026"],
-  [
-    "Incorporated",
-    "19 October 2026, under the Companies and Other Business Entities Act [Chapter 24:31]",
-  ],
   ["Status", "Registered"],
-  ["Registered office", "8125 Clipsham Views, Masvingo, Zimbabwe"],
+  ["Registered office", "Clipsham Views, Masvingo, Zimbabwe"],
 ];
 export const contact = {
   email: "info@gerboatlas.com",
   phone: "+263 77 610 9275",
-  address: "8125 Clipsham Views, Masvingo, Zimbabwe",
+  address: "Clipsham Views, Masvingo, Zimbabwe",
   web: "gerboatlas.com",
 };
 
@@ -55,7 +52,7 @@ export const projects = [
       "Invoicing and quoting for small businesses, with a dedicated dashboard for each of 30 industries, from mechanics and accountants to solar installers and hotels.",
     tags: ["30 industry dashboards", "Invoices", "Quotes"],
     links: [ { label: "Visit gerboai.com", url: "https://gerboai.com" } ],
-    image: "",
+    image: "register.png",
     showIndustries: true,
   },
   {

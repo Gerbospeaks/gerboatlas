@@ -6,14 +6,14 @@ export default function About() {
     <>
       <div className="page-head">
         <h1>About Gerbo Atlas</h1>
-        <p>A digital technology company building software that connects buyers and sellers.</p>
+        <p>A digital technology company building software that connects businesses, buyers and sellers.</p>
       </div>
       <section>
         <div className="wrap">
           <div className="row">
             <h2>Who we are</h2>
             <div>
-              <p>Gerbo Atlas is a digital technology company specialising in software as a service and digital marketplace solutions. Founded in 2026, we build and operate software ecosystems that connect buyers and sellers, and we provide automated subscription software to small merchants and regional users.</p>
+              <p>Gerbo Atlas is a digital technology company specialising in software as a service and digital marketplace solutions. Founded in 2026, we build and operate software ecosystems that connect businesses, buyers and sellers, and we provide automated subscription software to small merchants and regional users.</p>
               <p>Gerbo Atlas is also set up as a holding company and investment vehicle for businesses working in software as a service, cloud computing and digital platforms.</p>
             </div>
           </div>
