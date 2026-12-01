@@ -44,7 +44,7 @@ export default function Hero() {
         <h1><span className="a">Software that</span><span className="b">connects buyers</span><span className="c">and sellers</span></h1>
         <Arrow c="arrow" />
         <div className="cta">
-          <p className="sub">Subscription software and a digital marketplace built for small merchants and regional users.</p>
+          <p className="sub">Subscription softwares and digital marketplaces built for small merchants and regional users.</p>
           <Link className="btn" to="/contact">Get started <Arrow s={11} /></Link>
         </div>
       </div>

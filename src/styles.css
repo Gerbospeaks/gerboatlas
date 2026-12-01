@@ -139,11 +139,11 @@ a {
 }
 .side {
   position: absolute;
-  left: 4vw;
+  left: 1vw;
   top: 0;
   bottom: 0;
   width: 56px;
-  border-right: 1px solid rgba(255, 255, 255, 0.18);
+  border-right: 1px solid rgba(207, 207, 207, 0.767);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -208,7 +208,7 @@ h1 .c {
 .sub {
   margin: 44px 0 0;
   max-width: 260px;
-  font: 400 12px/1.6 var(--sans);
+  font: 400 16px/1.6 var(--sans);
   opacity: 0.9;
   animation: fade 1s 3.2s both;
 }
@@ -233,7 +233,7 @@ h1 .c {
 .card {
   position: absolute;
   right: 4vw;
-  bottom: 12%;
+  bottom: 18%;
   width: min(18vw, 280px);      /* phone is tall, so keep the width modest */
   min-width: 170px;
   aspect-ratio: 1300 / 2570;    /* match the phone PNG */
@@ -321,7 +321,7 @@ h1 .c {
 }
 .wm {
   position: absolute;
-  left: 3vw;
+  left: 4vw;
   right: 0;
   bottom: -0.075em;
   overflow: hidden;
@@ -692,7 +692,7 @@ footer a:hover {
 }
 .logo-chip img {
   display: block;
-  height: 34px;
+  height: 48px;
   width: auto;
   max-width: 100%;
 }
