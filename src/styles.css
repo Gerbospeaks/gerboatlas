@@ -61,7 +61,7 @@ a {
   min-height: 620px;
   overflow: hidden;
   background: #07151a;
-  color: #fff;
+  color: #f3efe6;
   isolation: isolate;
 }
 .scene {
@@ -233,30 +233,80 @@ h1 .c {
 .card {
   position: absolute;
   right: 4vw;
-  bottom: 20%;
-  width: min(17vw, 230px);
+  bottom: 12%;
+  width: min(18vw, 280px);      /* phone is tall, so keep the width modest */
   min-width: 170px;
-  aspect-ratio: 0.9;
-  padding: 16px;
+  aspect-ratio: 1300 / 2570;    /* match the phone PNG */
   color: #fff;
   text-decoration: none;
+  background: transparent;
+  animation: cardup 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) 3s both;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.35)); /* replaces box-shadow, which would draw a rectangle */
+  isolation: isolate;
+}
+
+/* The phone's screen area */
+.card .screen {
+  position: absolute;
+  top: 3.9%;
+  bottom: 3.5%;
+  left: 8%;
+  right: 7.3%;
+  border-radius: 8% / 4%;
+  overflow: hidden;
   background: linear-gradient(160deg, #d9a766 0%, #a86a3a 55%, #6b3f25 100%);
+  z-index: 0;
+}
+
+.card .screen-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* Darken the bottom so text stays readable */
+.card .screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.1) 30%, rgba(0,0,0,0.75) 100%);
+}
+
+/* Logo, arrow and text, kept inside the screen and clear of the notch */
+.card .screen-content {
+  position: absolute;
+  inset: 0;
+  padding: 11% 8% 9%;           /* top padding clears the notch */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  animation: cardup 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) 3s both;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  z-index: 1;
 }
+
 .card .top {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
 }
+
 .card p {
   margin: 0;
-  font: 500 clamp(17px, 1.7vw, 24px)/1.1 var(--serif);
+  font: 500 clamp(15px, 1.4vw, 21px)/1.1 var(--serif);
   text-transform: uppercase;
   letter-spacing: 0.03em;
+}
+
+/* Frame sits on top of everything */
+.card .phone-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
 }
 @keyframes cardup {
   from {
@@ -892,5 +942,54 @@ button.visit {
 @media (max-width: 560px) {
   .inds {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .hero {
+    --pw: min(52vw, 220px);     /* phone width */
+    --ptop: 270px;              /* distance from top of hero to top of phone */
+  }
+
+  /* Hide the paragraph and the small decorative arrow */
+  .hero .sub,
+  .hero .copy > .arrow {
+    display: none;
+  }
+
+  /* Let the heading and button position themselves against the hero */
+  .hero .copy {
+    display: contents;
+  }
+
+  /* Heading moved up, just under the nav */
+  .hero .copy h1 {
+    position: absolute;
+    top: 110px;
+    left: 0;
+    right: 0;
+    margin: 0;
+    text-align: center;
+  }
+
+  /* Phone centered horizontally */
+  .card {
+    top: var(--ptop);
+    bottom: auto;
+    left: 0;
+    right: 0;
+    margin-inline: auto;        /* centers without using transform, so your animation still works */
+    width: var(--pw);
+    min-width: 0;
+  }
+
+  /* Get started button centered on the phone */
+  .hero .cta {
+    position: absolute;
+    top: calc(var(--ptop) + var(--pw) * 0.99);  /* half the phone height (1300/2570 ratio) */
+    left: 0;
+    right: 0;
+    margin: -24px auto 0;       /* pulls it up by about half the button height */
+    width: fit-content;
+    z-index: 5;                 /* above the phone */
   }
 }

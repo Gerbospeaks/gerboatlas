@@ -5,7 +5,7 @@ import { navItems } from './Layout.jsx'
 import { contact } from '../data.js'
 import logo from '../assets/gerbo-atlas-logo.png'
 import logoIcon from '../assets/gerbo-atlas-icon.png'
-
+import cardImage from '../assets/portfolio-card.png'
 const base = import.meta.env.BASE_URL
 
 export default function Hero() {
@@ -48,13 +48,19 @@ export default function Hero() {
           <Link className="btn" to="/contact">Get started <Arrow s={11} /></Link>
         </div>
       </div>
-      <Link className="card" to="/portfolio">
-        <div className="top">
-          <img src={logoIcon} alt="" width="34" height="34" className="card-icon" />
-          <Arrow s={18} />
-        </div>
-        <p>See the apps and sites we have built</p>
-      </Link>
+    <Link className="card" to="/portfolio">
+  <div className="screen">
+    
+    <div className="screen-content">
+      <div className="top">
+        <img src={logoIcon} alt="" width="34" height="34" className="card-icon" />
+        <Arrow s={18} />
+      </div>
+      <p>See the apps and sites we have built</p>
+    </div>
+  </div>
+  <img src={cardImage} alt="" className="phone-frame" aria-hidden="true" />
+</Link>
       <div className="wm" aria-hidden="true"><div className="in"><span>Gerbo </span><span>Atlas</span></div></div>
       <Sparkle s={28} c="star" />
     </header>
