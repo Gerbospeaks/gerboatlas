@@ -916,7 +916,7 @@ button.visit {
   display: flex;
   gap: 14px;
   align-items: flex-start;
-  padding: 16px 0;
+  padding: 0;
   border-top: 1px solid var(--line);
 }
 .inds .ico {
@@ -935,6 +935,18 @@ button.visit {
   color: var(--muted);
   font-size: 14px;
   line-height: 1.45;
+}
+.ind-link {
+  display: flex;
+  gap: 12px;
+  padding: 12px 14px;               /* whatever your li padding was */
+  color: inherit;
+  text-decoration: none;
+  height: 100%;
+}
+.ind-link:hover,
+.ind-link:focus-visible {
+ 
 }
 @media (max-width: 900px) {
   .inds {

@@ -56,8 +56,10 @@ export default function Portfolio() {
             <ul className="inds">
               {shown.map((i) => (
                 <li key={i.id}>
-                  <span className="ico" aria-hidden="true">{i.icon}</span>
-                  <span><b>{i.label}</b><small>{i.desc}</small></span>
+                <a href={i.url} className="ind-link">
+        <span className="ico" aria-hidden="true">{i.icon}</span>
+        <span><b>{i.label}</b><small>{i.desc}</small></span>
+      </a>
                 </li>
               ))}
             </ul>
