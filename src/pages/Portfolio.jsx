@@ -4,7 +4,7 @@ import { INDUSTRIES } from '../industries.js'
 
 const filters = [['All', 'All'], ['App', 'Apps'], ['Website', 'Websites']]
 
-const PREVIEW = 9
+const PREVIEW = 5
 const images = import.meta.glob('../assets/*.{png,jpg,jpeg,webp,svg}', {
   eager: true,
   query: '?url',
@@ -63,30 +63,26 @@ export default function Portfolio() {
           <div className="wrap">
             <h2>Gerbo AI Invoice covers {INDUSTRIES.length} industries.</h2>
             <p className="lead">Each industry gets its own dashboard, with quotes, invoices and job tracking set up for how that trade works.</p>
-            <ul className="inds">
-              {shown.map((i) => (
-                <li key={i.id}>
-                <a href={i.url} className="ind-link">
-       {shown.map((i) => {
-  const logo = getImage(i.logo)
-  return (
-    <li key={i.id}>
-      <a href={i.url} className="ind-link">
-        {logo ? (
-          <img className="ind-logo" src={logo} alt={`Gerbo ${i.label} logo`} loading="lazy" />
-        ) : (
-          <span className="ico" aria-hidden="true">{i.icon}</span>
-        )}
-       <span><small>{i.desc}</small></span>
-      </a>
-    </li>
-  )
-})}
-        <span><small>{i.desc}</small></span>
-      </a>
-                </li>
-              ))}
-            </ul>
+           <ul className="inds">
+  {shown.map((i) => {
+    const logo = getImage(i.logo)
+    return (
+      <li key={i.id}>
+        <a href={i.url} className="ind-link" target="_blank" rel="noopener noreferrer">
+          <span className="ind-media">
+            {logo ? (
+              <img className="ind-logo" src={logo} alt={`Gerbo ${i.label} logo`} loading="lazy" />
+            ) : (
+              <span className="ico" aria-hidden="true">{i.icon}</span>
+            )}
+          </span>
+          <span className="ind-desc">{i.desc}</span>
+          <span className="ind-go" aria-hidden="true">Visit →</span>
+        </a>
+      </li>
+    )
+  })}
+</ul>
             <button type="button" className="link" aria-expanded={all} onClick={() => setAll(!all)}>
               {all ? 'Show fewer' : `Show all ${INDUSTRIES.length} industries`}
             </button>
