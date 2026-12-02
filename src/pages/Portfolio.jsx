@@ -67,8 +67,22 @@ export default function Portfolio() {
               {shown.map((i) => (
                 <li key={i.id}>
                 <a href={i.url} className="ind-link">
-        <span className="ico" aria-hidden="true">{i.icon}</span>
-        <span><b>{i.label}</b><small>{i.desc}</small></span>
+       {shown.map((i) => {
+  const logo = getImage(i.logo)
+  return (
+    <li key={i.id}>
+      <a href={i.url} className="ind-link">
+        {logo ? (
+          <img className="ind-logo" src={logo} alt={`Gerbo ${i.label} logo`} loading="lazy" />
+        ) : (
+          <span className="ico" aria-hidden="true">{i.icon}</span>
+        )}
+       <span><small>{i.desc}</small></span>
+      </a>
+    </li>
+  )
+})}
+        <span><small>{i.desc}</small></span>
       </a>
                 </li>
               ))}

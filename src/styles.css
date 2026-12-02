@@ -919,6 +919,18 @@ button.visit {
   padding: 0;
   border-top: 1px solid var(--line);
 }
+.ind-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ind-logo {
+  width: 120px;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+}
 .inds .ico {
   font-size: 24px;
   line-height: 1.2;

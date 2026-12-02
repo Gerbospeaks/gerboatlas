@@ -1,6 +1,5 @@
 // Gerbo AI Invoice industry dashboards. Format: [id, label, icon, description, subdomain (if different from id)]
 
-
 const rows = [
   ['mechanics', 'Mechanics', '🔧', 'Job cards & workshop invoices'],
   ['accounting', 'Accounting', '📊', 'Tax invoices & client billing'],
@@ -23,7 +22,7 @@ const rows = [
   ['hotel', 'Hotel', '🏨', 'Guest billing & event invoicing'],
   ['education', 'Education', '🎓', 'School fee & parent billing'],
   ['carpentry', 'Carpentry', '🪚', 'Custom job quotes & invoices'],
-  ['towing', 'Towing', '🚗', 'Recovery & storage invoicing',],
+  ['towing', 'Towing', '🚗', 'Recovery & storage invoicing'],
   ['welding', 'Welding', '🔥', 'Job cards & fabrication billing'],
   ['technology', 'Technology', '💻', 'IT services & software licensing'],
   ['upholstery', 'Upholstery', '🪑', 'Furniture repair & customization'],
@@ -34,11 +33,44 @@ const rows = [
   ['restaurant', 'Restaurant', '🍽️', 'Order, catering & event billing'],
 ]
 
+// Logo filenames in src/assets/, keyed by industry id.
+// Industries without a logo yet fall back to their emoji icon.
+const LOGOS = {
+  mechanics: 'mechanics-logo-top.png',
+  accounting: 'accounting-top-logo.png',
+  healthcare: 'healthcare-logo-top.png',
+  electrical: 'electrical-logo-top.png',
+  plumbing: 'plumbing-logo-top.png',
+  construction: 'construction-logo-top.png',
+  cleaning: 'cleaning-logo-top.png',
+  legal: 'legal-logo-top.png',
+  landscaping: 'landscaping-logo-top.png',
+  logistics: 'logistics-logo-top.png',
+  photography: 'photography-logo-top.png',
+  flooring: 'flooring-logo-top.png',
+  hvac: 'hvac-logo-top.png',
+  painting: 'painting-logo-top.png',
+  hotel: 'hotel-logo-top.png',
+  education: 'educare-logo-top.png',
+  carpentry: 'carpentry-logo-top.png',
+  towing: 'towing-logo-top.png',
+  upholstery: 'upholstery-logo-top.png',
+  'pest-control': 'pestcontrol-logo-top.png',
+  'pool-services': 'poolservices-logo-top.png',
+  'window-repair': 'windowrepair-logo-top.png',
+  restaurant: 'restaurant-logo-top.png',
+  technology: 'technology-logo-top.png',
+  solar: 'solarinstallation-logo-top.png',
+  realestate: 'realestate-logo-top.png',
+  virtualservice: 'virtualservice-logo-top.png',
+}
+
 const DOMAIN = 'gerboai.com'
 export const INDUSTRIES = rows.map(([id, label, icon, desc, host]) => ({
   id,
   label,
   icon,
   desc,
+  logo: LOGOS[id],
   url: `https://${host || `${id}.${DOMAIN}`}`,
 }))
