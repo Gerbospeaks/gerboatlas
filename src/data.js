@@ -115,12 +115,12 @@ export const projects = [
   },
   {
     id: "gerboai",
-    name: "Gerbo Atlas",
+    name: "Gerboai Invoice",
     type: "Website",
-    summary: "The Gerbo Atlas website.",
+    summary: "The Gerboai Invoice website.",
     tags: [],
-    links: [{ label: "Visit gerboatlas.com", url: "https://gerboatlas.com" }],
-    image: "",
+    links: [{ label: "Visit gerboai.com", url: "https://gerboai.com" }],
+    image: "gerboai_com.png",
   },
   {
     id: "videolid",
