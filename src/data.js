@@ -52,7 +52,7 @@ export const projects = [
       "Invoicing and quoting for small businesses, with a dedicated dashboard for each of 30 industries, from mechanics and accountants to solar installers and hotels.",
     tags: ["30 industry dashboards", "Invoices", "Quotes"],
     links: [ { label: "Visit gerboai.com", url: "https://gerboai.com" } ],
-    image: "register.png",
+    image: "gerboai_com.png",
     showIndustries: true,
   },
   {
@@ -64,7 +64,7 @@ export const projects = [
     links: [
       { label: "Get it on Google Play", url: "https://play.google.com/store/apps/details?id=com.gerbo.kraalmarket&pcampaignid=web_share" }
     ],
-    image: "",
+    image: "kraalmarket_com.png",
   },
   {
     id: "kraal-web",
@@ -73,7 +73,7 @@ export const projects = [
     summary: "Kraal Market Website is a livestock marketplace that brings the whole trade together in one place: buyers, sellers, transporters and veterinary field officers.",
     tags: [],
     links: [{ label: "Visit kraalmarket.com", url: "https://kraalmarket.com" }],
-    image: "",
+    image: "kraalmarket_com.png",
   },
   {
     id: "afrivoucher",
@@ -82,7 +82,7 @@ export const projects = [
     summary: "AfriVoucher is an online gift experience marketplace for Zimbabwe that delivers vouchers via WhatsApp.",
     tags: [],
     links: [{ label: "Visit afrivoucher.com", url: "https://afrivoucher.com" }],
-    image: "",
+    image: "afrivoucher_com.png",
   },
   {
     id: "reelancestry",
@@ -93,7 +93,7 @@ export const projects = [
     links: [
       { label: "Visit reelancestry.com", url: "https://reelancestry.com" },
     ],
-    image: "",
+    image: "reelancestry_com.png",
   },
   {
     id: "afurnhub",
@@ -102,7 +102,7 @@ export const projects = [
     summary: "From Reupholstery to Bespoke Creations. – We revive your most loved pieces. Reimagined in luxury.",
     tags: [],
     links: [{ label: "Visit afurnhub.com", url: "https://afurnhub.com" }],
-    image: "",
+    image: "afurnhub_com.png",
   },
   {
     id: "solid5",
@@ -111,7 +111,7 @@ export const projects = [
     summary: "The Solid5 website.",
     tags: [],
     links: [{ label: "Visit solid5.co.za", url: "https://solid5.co.za" }],
-    image: "",
+    image: "solid5_co_za.png",
   },
   {
     id: "gerboai",
@@ -129,6 +129,6 @@ export const projects = [
     summary: "The Videolid website.",
     tags: [],
     links: [{ label: "Visit videolid.com", url: "https://videolid.com" }],
-    image: "",
+    image: "videolid_com.png",
   },
 ];

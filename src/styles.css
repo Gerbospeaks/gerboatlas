@@ -948,6 +948,14 @@ button.visit {
 .ind-link:focus-visible {
  
 }
+.cover { aspect-ratio: 4 / 3; overflow: hidden; }
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
 @media (max-width: 900px) {
   .inds {
     grid-template-columns: repeat(2, 1fr);

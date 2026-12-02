@@ -3,9 +3,14 @@ import { projects } from '../data.js'
 import { INDUSTRIES } from '../industries.js'
 
 const filters = [['All', 'All'], ['App', 'Apps'], ['Website', 'Websites']]
-const asset = (p) => import.meta.env.BASE_URL + p.replace(/^\//, '')
-const PREVIEW = 9
 
+const PREVIEW = 9
+const images = import.meta.glob('../assets/*.{png,jpg,jpeg,webp,svg}', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+})
+const getImage = (name) => (name ? images[`../assets/${name}`] : undefined)
 export default function Portfolio() {
   const [filter, setFilter] = useState('All')
   const [all, setAll] = useState(false)
@@ -28,11 +33,15 @@ export default function Portfolio() {
             ))}
           </div>
           <div className="works">
-            {list.map((p) => (
+           {list.map((p) => {
+             const src = getImage(p.image)
+             return (
               <article className="work" key={p.id}>
                 <div className={'cover c' + (projects.indexOf(p) % 3)}>
-                  {p.image ? <img src={asset(p.image)} alt={`${p.name} screenshot`} loading="lazy" /> : <span aria-hidden="true">{p.name.slice(0, 1)}</span>}
-                </div>
+        {src
+          ? <img src={src} alt={`${p.name} screenshot`} loading="lazy" />
+          : <span aria-hidden="true">{p.name.slice(0, 1)}</span>}
+      </div>
                 <p className="kind">{p.type}{p.year ? `, ${p.year}` : ''}</p>
                 <h3>{p.name}</h3>
                 <p className="desc">{p.summary}</p>
@@ -44,7 +53,8 @@ export default function Portfolio() {
                   </div>
                 )}
               </article>
-            ))}
+            )
+})}
           </div>
         </div>
       </section>
