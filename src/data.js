@@ -64,7 +64,7 @@ export const projects = [
     links: [
       { label: "Get it on Google Play", url: "https://play.google.com/store/apps/details?id=com.gerbo.kraalmarket&pcampaignid=web_share" }
     ],
-    image: "kraalmarket_com.png",
+    image: "kraalmarket_app.png",
   },
   {
     id: "kraal-web",
