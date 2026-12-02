@@ -4,7 +4,7 @@ import { INDUSTRIES } from '../industries.js'
 
 const filters = [['All', 'All'], ['App', 'Apps'], ['Website', 'Websites']]
 
-const PREVIEW = 5
+const PREVIEW = 4
 const images = import.meta.glob('../assets/*.{png,jpg,jpeg,webp,svg}', {
   eager: true,
   query: '?url',
