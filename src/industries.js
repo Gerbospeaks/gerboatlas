@@ -56,13 +56,16 @@ const LOGOS = {
   towing: 'towing-logo-top.png',
   upholstery: 'upholstery-logo-top.png',
   'pest-control': 'pestcontrol-logo-top.png',
-  'pool-services': 'poolservices-logo-top.png',
+  'pool-services': 'poolservice-logo-top.png',
   'window-repair': 'windowrepair-logo-top.png',
-  restaurant: 'restaurant-logo-top.png',
+  restaurant: 'restaurants-logo-top.png',
+  retail: 'retail-logo-top.png',
   technology: 'technology-logo-top.png',
-  solar: 'solarinstallation-logo-top.png',
+  solar: 'solar-logo-top.png',
+  security: 'security-logo-top.png',
+  welding: 'welding-logo-top.png',
   realestate: 'realestate-logo-top.png',
-  virtualservice: 'virtualservice-logo-top.png',
+  virtualservice: 'virtual-logo-top.png',
 }
 
 const DOMAIN = 'gerboai.com'
